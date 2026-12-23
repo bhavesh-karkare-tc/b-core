@@ -14,6 +14,9 @@ later, so everything shared (shell, design tokens, UI components) must be module
 | Sprint plan and current status | `docs/SPRINT_PLAN.md` |
 | Missed / deferred / pending work (add to it whenever something is skipped) | `docs/BACKLOG.md` |
 | High-fidelity mockups (visual reference only, not production code) | `docs/design/mockups/*.dc.html` |
+| B-Core 2.0 PRD (draft): platform, Home, Dashboard, Reports, release plan | `docs/v2/PRD.md` |
+| B-Core 2.0 user flows (F1–F12) | `docs/v2/USER_FLOWS.md` |
+| B-Core 2.0 module specs (Fitness, Finance, Work & Growth, Entertainment) | `docs/v2/modules/*.md` |
 | Low-fi wireframes (all 56 mobile + 8 web screens) | Figma: https://www.figma.com/design/tmfLgAFRgMXKhf9lDAY4IH |
 
 When requirements and code disagree, `docs/MASTER_DOC.md` wins. If something is unclear or missing

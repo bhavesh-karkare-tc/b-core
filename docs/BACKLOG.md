@@ -96,6 +96,22 @@ Source: Figma page "3 · Web – Winter Arc". The layout pass itself is tracked 
 - [ ] Squads and leaderboard (screen #22).
 - [ ] Rank-up moment.
 
+## B-Core 2.0 — deferred past 2.0 GA (from `docs/v2/PRD.md` §7, §9)
+
+Added 2026-12-23 with the 2.0 PRD draft. 2.0 milestones themselves go into `docs/SPRINT_PLAN.md`
+once the PRD is approved.
+
+- [ ] Native app (Expo / React Native) — needed for Android SMS reading (FIN-4), widgets, lock-screen log, voice log.
+- [ ] Account Aggregator bank sync (S26) — paid + regulated; revisit before public launch.
+- [ ] Google Fit / Health Connect / Apple Health sync for steps, sleep, workouts (S25).
+- [ ] MF NAV / stock price auto-fetch, CAS import, XIRR (FIN-7).
+- [ ] Barcode scan and photo food log (FIT-3).
+- [ ] Regional OTT availability for releases (ENT-2 open question).
+- [ ] AI weekly coach note across pillars (S24).
+- [ ] People/birthdays (S20), documents vault (S21), trips budget (S22), games/music/podcasts (S23).
+- [ ] Shared/family finance and accountability partner (S28).
+- [ ] Multi-currency and Hinglish UI.
+
 ## Process notes
 
 - [x] Commit `84cb0ba` (Today W02 layout) was made without asking; its follow-up fixes went into a
